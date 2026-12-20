@@ -23,5 +23,5 @@ Hovering over a show displays additional details:
 * Once an event has ended, an email notification will be automatically sent to notify users that the event has concluded. This helps ensure timely follow-up actions post-event.
 ## Usage
 The Show Calendar helps EMERALD easily track and visualize upcoming events in a clear, interactive, and visually appealing format.
-## Final Output
+## Dashboard Preview
 ![final output](https://github.com/user-attachments/assets/91ab016a-6fcf-44ab-8869-c21bfac2e281)
